@@ -5,7 +5,7 @@ from utils_models import *
 os.environ["CUDA_DEVICE_ORDER"]    = "PCI_BUS_ID"
 '''I replace this os.environ["CUDA_VISIBLE_DEVICES"] = "1" by the line below to allow runing experiments in different GPU in parallel'''
 '''os.environ.setdefault("CUDA_VISIBLE_DEVICES", "0")'''
-os.environ["CUDA_VISIBLE_DEVICES"] = "1"
+os.environ["CUDA_VISIBLE_DEVICES"] = "0"
 device = torch.device("cuda:0" if torch.cuda.is_available() else "cpu")
 max_norm = 10
 # --- Evaluate a NN model
