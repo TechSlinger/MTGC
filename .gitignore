@@ -1,0 +1,45 @@
+# Virtual environments
+venv/
+.venv/
+env/
+mtgc38/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE settings
+.idea/
+.vscode/
+
+# Datasets
+data/
+datasets/
+
+# Experiment results
+results/
+outputs/
+logs/
+
+# Model checkpoints
+*.pth
+*.pt
+*.ckpt
+
+# Environment variables
+.env
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Temporary files
+*.log
+*.tmp
+
+# Windows
+Thumbs.db
+
+# Ignore one file
+run_partial_old.py
+utils_partial_old.py
